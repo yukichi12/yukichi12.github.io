@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YUKI Apps</title>
+<meta name="claude:search" content="Website of YUKI Apps, a small developer of smartphone apps. The sky-blue page introduces the business, its Android app PhotoBackupDirect for copying photos and videos to external storage, the business details and how to get in touch, in Japanese and English.">
+<meta name="description" content="YUKI Apps は、スマートフォン向けアプリの企画・開発・販売を行う個人事業です。YUKI Apps develops and sells smartphone apps.">
+<link rel="icon" href="img/favicon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1b24);--ink:light-dark(#0b2a3c,#e6f1f7);--sub:light-dark(#4a6272,#a9bfcc);--sky:#87ceeb;--deep:light-dark(#0b6fb8,#7cc4f0);--panel:light-dark(#eef7fc,#132a38);--line:light-dark(#d4e6f1,#24404f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP",sans-serif;overflow-x:clip}
+a{color:var(--deep)}
+a:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--sky);color:#0b2a3c}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#0b2a3c;text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:10px;box-shadow:0 0 0 2px #fff}
+.lang{display:flex;gap:8px}
+.lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:#fff;color:#0b2a3c;text-decoration:none;font-weight:700;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;padding-block:28px 48px}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:0 0 14px}
+.hero p{margin:0;font-size:17px;max-width:32em}
+.hero img{width:100%;height:auto;border-radius:16px;box-shadow:0 12px 32px rgba(11,42,60,.18);display:block}
+section{padding-block:48px}
+section+section{border-top:1px solid var(--line)}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.25;margin:0 0 18px}
+h3{font-size:20px;line-height:1.4;margin:0 0 6px}
+.app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.apphead{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.apphead img{width:72px;height:72px;border-radius:16px}
+.soon{display:inline-block;background:var(--panel);color:var(--deep);border:1px solid var(--line);border-radius:14px;padding:2px 12px;font-size:14px;font-weight:700}
+ul.pts{list-style:none;padding:0;margin:16px 0}
+ul.pts li{padding:10px 0 10px 30px;border-bottom:1px solid var(--line);position:relative}
+ul.pts li::before{content:"";position:absolute;left:4px;top:19px;width:14px;height:8px;border-left:3px solid var(--deep);border-bottom:3px solid var(--deep);transform:rotate(-45deg)}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.shots img{flex:none;width:min(46%,220px);height:auto;border-radius:14px;scroll-snap-align:start;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;max-width:760px}
+th,td{text-align:start;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{width:9em;color:var(--sub);font-weight:600}
+td{overflow-wrap:anywhere}
+.blank{background:light-dark(#fff3c4,#4a3d0a);padding:1px 8px;border-radius:4px}
+.contact{background:var(--panel);border-radius:16px;padding:24px;max-width:760px}
+.contact p{margin:0 0 6px}
+.mail{font-size:20px;font-weight:700}
+.en{background:var(--panel)}
+.en section+section{border-top-color:var(--line)}
+footer{background:#0b2a3c;color:#d7ecf7;padding-block:24px;font-size:14px}
+footer a{color:#bfe6f8}
+@media(max-width:760px){.hero,.app{grid-template-columns:minmax(0,1fr)}.hero{padding-block:12px 36px}th{width:7em}}
+html{scroll-padding-top:16px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#ja"><img src="img/icon-192.png" alt="">YUKI Apps</a>
+    <nav class="lang" aria-label="Language"><a href="#ja" lang="ja">日本語</a><a href="#en" lang="en">English</a></nav>
+  </div>
+  <div class="wrap hero">
+    <div>
+      <h1>毎日使える、<br>シンプルなスマホアプリを。</h1>
+      <p>YUKI Apps は、スマートフォン・タブレット向けアプリの企画・開発・販売を行う個人事業です。わかりやすく、安心して使えるアプリを作っています。</p>
+    </div>
+    <img src="img/feature.webp" width="1024" height="500" alt="PhotoBackupDirect の紹介画像。写真・動画を外部ストレージへ、インターネットを使わずそのままコピー">
+  </div>
+</header>
+
+<main>
+<div id="ja" lang="ja">
+  <section class="wrap">
+    <h2>アプリ</h2>
+    <div class="app">
+      <div>
+        <div class="apphead">
+          <img src="img/icon-192.png" alt="PhotoBackupDirect のアイコン">
+          <div>
+            <h3>PhotoBackupDirect - 写真・動画USB保存</h3>
+            <span class="soon">Google Play で近日公開予定</span>
+          </div>
+        </div>
+        <p>Android のスマホ・タブレットの写真・動画を、USBメモリ・SSD・SDカードなどの外部ストレージに、そのままのフォルダ構成でコピーするアプリです。</p>
+        <ul class="pts">
+          <li>インターネット権限なし。写真・動画がどこかへ送られることはありません</li>
+          <li>2回目からは、増えた分だけをコピー</li>
+          <li>バックアップした写真をアプリで見て、スマホに戻せます</li>
+          <li>15の言語に対応</li>
+          <li>無料でお試しでき、全機能は買い切りの「Pro」で使えます</li>
+        </ul>
+        <p><a href="https://claude.ai/artifact/EZGG1D7K74buGD5A45oZnw">プライバシーポリシー</a></p>
+      </div>
+      <div class="shots" tabindex="0" aria-label="アプリの画面">
+        <img src="img/screen-1.webp" width="540" height="960" alt="外部ストレージのカード。容量の円グラフとコピー済みの件数" loading="lazy">
+        <img src="img/screen-2.webp" width="540" height="960" alt="バックアップした写真の一覧から選んでスマホに戻す画面" loading="lazy">
+        <img src="img/screen-3.webp" width="540" height="960" alt="インターネット権限なし・データ収集ゼロの説明" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>事業者情報</h2>
+    <table>
+      <tr><th>屋号</th><td>YUKI Apps</td></tr>
+      <tr><th>事業形態</th><td>個人事業</td></tr>
+      <tr><th>事業内容</th><td>スマートフォン向けアプリの企画・開発・販売</td></tr>
+      <tr><th>開業</th><td>2026年12月</td></tr>
+      <tr><th>所在地</th><td>〒530-0001 大阪府大阪市北区梅田1丁目1番3号 大阪駅前第3ビル11階2号室</td></tr>
+      <tr><th>電話</th><td>080-5309-7640</td></tr>
+      <tr><th>メール</th><td><a href="mailto:yukiapps25@gmail.com">yukiapps25@gmail.com</a></td></tr>
+    </table>
+  </section>
+
+  <section class="wrap">
+    <h2>お問い合わせ</h2>
+    <div class="contact">
+      <p>アプリについてのご質問やご意見は、メールでお気軽にお寄せください。</p>
+      <p class="mail">yukiapps25@gmail.com</p>
+    </div>
+  </section>
+</div>
+
+<div id="en" lang="en" class="en">
+  <section class="wrap">
+    <h2>About YUKI Apps</h2>
+    <p>YUKI Apps is a sole proprietorship based in Osaka, Japan that plans, develops and sells apps for smartphones and tablets. We make simple apps that people can use with confidence every day.</p>
+  </section>
+
+  <section class="wrap">
+    <h2>Apps</h2>
+    <div class="apphead">
+      <img src="img/icon-192.png" alt="PhotoBackupDirect icon">
+      <div>
+        <h3>PhotoBackupDirect</h3>
+        <span class="soon">Coming soon on Google Play</span>
+      </div>
+    </div>
+    <p>An Android app that copies the photos and videos on your phone or tablet to external storage, such as a USB flash drive, SSD or SD card, keeping the same folder structure.</p>
+    <ul class="pts">
+      <li>No internet permission: your photos and videos are never sent anywhere</li>
+      <li>After the first backup, only new files are copied</li>
+      <li>View your backed-up photos in the app and restore them to your device</li>
+      <li>Available in 15 languages</li>
+      <li>Free to try, with all features unlocked by a one-time "Pro" purchase</li>
+    </ul>
+    <p><a href="https://claude.ai/artifact/EZGG1D7K74buGD5A45oZnw#en">Privacy Policy</a></p>
+  </section>
+
+  <section class="wrap">
+    <h2>Business information</h2>
+    <table>
+      <tr><th>Trade name</th><td>YUKI Apps</td></tr>
+      <tr><th>Business type</th><td>Sole proprietorship</td></tr>
+      <tr><th>Business</th><td>Planning, development and sales of smartphone apps</td></tr>
+      <tr><th>Established</th><td>December 2026</td></tr>
+      <tr><th>Address</th><td>Room 2, 11F, Osaka Ekimae Dai-3 Building, 1-1-3 Umeda, Kita-ku, Osaka 530-0001, Japan</td></tr>
+      <tr><th>Phone</th><td>+81-80-5309-7640</td></tr>
+      <tr><th>Email</th><td><a href="mailto:yukiapps25@gmail.com">yukiapps25@gmail.com</a></td></tr>
+    </table>
+  </section>
+
+  <section class="wrap">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>For questions or feedback about our apps, please email us.</p>
+      <p class="mail">yukiapps25@gmail.com</p>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 YUKI Apps</div>
+</footer>
+</body>
+</html>
